@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Không gian trưng bày số 75 năm xây dựng, chiến đấu, trưởng thành và phát triển của lực lượng Văn phòng Cơ quan Cảnh sát điều tra (31/12/1951 – 31/12/2026).">
+<title>Biên niên 75 năm Văn phòng Cơ quan CSĐT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+/* Bố cục: một cột đọc dọc như đi dọc hành lang bảo tàng; trục biên niên chạy bên trái, hiện vật (ảnh, trích dẫn, huân chương) gắn vào trục */
+:root{
+  color-scheme:dark;
+  --bg:#0d1712; --surface:#15231b; --surface-2:#1c2f24; --line:#2c4436;
+  --gold:#e6bd57; --gold-soft:#c9a24a; --red:#cf3a2f; --red-deep:#8e1d17;
+  --text:#f3eddc; --mute:#a9b5a6;
+  --display:"Playfair Display","Times New Roman",serif;
+  --body:"Be Vietnam Pro",system-ui,"Segoe UI",Arial,sans-serif;
+  --w:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--gold)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.18}
+.eyebrow{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+
+/* ---------- Mở đầu ---------- */
+.hero{position:relative;border-bottom:3px solid var(--gold);background:
+  linear-gradient(90deg,rgba(13,23,18,.97) 0%,rgba(13,23,18,.9) 42%,rgba(13,23,18,.35) 100%),
+  url("img/le75-hchcm.jpg") right center/cover no-repeat}
+.hero .wrap{padding-top:56px;padding-bottom:48px;display:grid;gap:22px}
+.hero .big{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.hero .n{font-family:var(--display);font-weight:800;font-size:clamp(5.5rem,20vw,11rem);line-height:.8;color:var(--gold);letter-spacing:-.03em}
+.hero .yr{font-weight:700;letter-spacing:.18em;font-size:clamp(.95rem,2.4vw,1.25rem);line-height:1.35;padding-bottom:.4em}
+.hero h1{font-size:clamp(1.7rem,5vw,3.1rem);max-width:17ch}
+.hero p.lead{max-width:60ch;color:#e4dcc6}
+.hero .dates{font-family:var(--display);font-size:clamp(1.05rem,2.6vw,1.4rem);color:var(--gold);font-weight:700}
+.honors{display:flex;gap:10px;flex-wrap:wrap}
+.honors span{border:1px solid var(--gold-soft);background:rgba(230,189,87,.1);padding:7px 14px;border-radius:999px;font-size:.88rem;font-weight:600}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border-radius:8px;padding:11px 18px;font-weight:600;border:1px solid var(--gold);background:var(--gold);color:#221a05}
+.btn.ghost{background:transparent;color:var(--gold)}
+
+/* ---------- Thanh điều hướng ---------- */
+nav.top{position:sticky;top:0;z-index:20;background:rgba(13,23,18,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.top .wrap::-webkit-scrollbar{display:none}
+nav.top a{flex:none;color:var(--mute);text-decoration:none;font-size:.9rem;font-weight:600;padding:14px 12px;border-bottom:2px solid transparent;white-space:nowrap}
+nav.top a:hover,nav.top a.on{color:var(--gold);border-bottom-color:var(--gold)}
+
+section{padding:64px 0 8px}
+.sh{display:grid;gap:8px;margin-bottom:28px;max-width:70ch}
+.sh h2{font-size:clamp(1.6rem,4vw,2.35rem)}
+.sh p{color:var(--mute)}
+.listen{justify-self:start;margin-top:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600;color:var(--gold)}
+.listen[aria-pressed="true"]{background:var(--gold);color:#221a05;border-color:var(--gold)}
+
+/* ---------- Con số ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.stat{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:18px}
+.stat b{display:block;font-family:var(--display);font-size:2.1rem;color:var(--gold);line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:.92rem;color:#d9d2bd}
+
+/* ---------- Biên niên ---------- */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 15px;font-size:.88rem;font-weight:600;color:var(--mute)}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.tl{position:relative;display:grid;gap:18px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:3px;border-radius:2px;background:linear-gradient(var(--gold),var(--red))}
+.ev{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:grid;gap:8px}
+.ev::before{content:"";position:absolute;left:-33px;top:22px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:4px solid var(--gold)}
+.ev.key{border-color:var(--gold-soft);background:linear-gradient(135deg,#3a130f,#1f2a1d 70%)}
+.ev.key::before{background:var(--gold);border-color:var(--red);width:21px;height:21px;left:-35px}
+.ev .when{font-family:var(--display);font-weight:700;font-size:1.3rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.ev .era{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.ev h3{font-size:1.2rem}
+.ev p{color:#e2dbc7;max-width:72ch}
+.ev figure{margin-top:6px;max-width:560px}
+.ev figure img{border-radius:8px;border:1px solid var(--line);cursor:zoom-in}
+figcaption{font-size:.84rem;color:var(--mute);margin-top:6px}
+.ev[hidden]{display:none}
+
+/* ---------- Thời kỳ ---------- */
+.tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:22px;scrollbar-width:none}
+.tabs button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:12px 14px;font-weight:600;color:var(--mute);white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--gold);border-bottom-color:var(--gold)}
+.panel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px}
+.panel h3{font-size:1.45rem;margin-bottom:10px}
+.panel p{color:#e2dbc7;margin-bottom:12px;max-width:65ch}
+.cases{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:18px 20px}
+.cases h4{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.cases ul{list-style:none;display:grid;gap:9px}
+.cases li{padding-left:18px;position:relative;font-size:.95rem;color:#e7e0cc}
+.cases li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+
+/* ---------- Lời chỉ đạo ---------- */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:grid;gap:12px;align-content:start}
+.q.lead{grid-column:1/-1;background:linear-gradient(135deg,#40140f,#1a2a1f 75%);border-color:var(--gold-soft);grid-template-columns:minmax(0,1fr) minmax(0,340px);align-items:center}
+.q blockquote{font-family:var(--display);font-style:italic;font-size:1.12rem;line-height:1.5;color:#fbf4df}
+.q.lead blockquote{font-size:clamp(1.15rem,2.6vw,1.5rem)}
+.q blockquote::before{content:"“";display:block;font-size:3rem;line-height:.6;color:var(--gold);font-style:normal;margin-bottom:6px}
+.q cite{font-style:normal;font-size:.9rem;color:var(--mute)}
+.q cite b{display:block;color:var(--gold);font-size:.98rem}
+.q img{border-radius:10px;border:1px solid var(--gold-soft)}
+.tasks{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;counter-reset:t}
+.task{counter-increment:t;background:var(--surface-2);border-radius:10px;padding:16px 16px 16px 58px;position:relative;font-size:.94rem;color:#e7e0cc}
+.task::before{content:counter(t);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#221a05;font-weight:700;display:grid;place-items:center}
+.task b{display:block;color:var(--text);margin-bottom:2px}
+
+/* ---------- Phần thưởng ---------- */
+.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.aw{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:grid;gap:6px;align-content:start}
+.aw.top{background:linear-gradient(160deg,#4a3a12,#1b2a1f 65%);border-color:var(--gold)}
+.aw svg{width:44px;height:44px}
+.aw .yr{font-variant-numeric:tabular-nums;font-weight:700;color:var(--gold);font-size:.9rem;letter-spacing:.08em}
+.aw h3{font-size:1.18rem}
+.aw p{font-size:.92rem;color:#d9d2bd}
+
+/* ---------- Tổ chức ---------- */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-bottom:26px}
+.fl{position:relative;background:var(--surface);border:1px solid var(--line);padding:16px 16px 16px 26px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%,16px 50%)}
+.fl:first-child{clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%);padding-left:16px}
+.fl.now{background:var(--red-deep)}
+.fl b{display:block;color:var(--gold);font-variant-numeric:tabular-nums}
+.fl span{font-size:.9rem;font-weight:600;display:block;padding-right:14px}
+.org{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+.org .root{max-width:420px;margin:0 auto;text-align:center;background:var(--gold);color:#221a05;font-weight:700;border-radius:8px;padding:12px}
+.org .stem{width:2px;height:20px;background:var(--gold);margin:0 auto}
+.org .kids{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;border-top:2px solid var(--gold);padding-top:20px;position:relative}
+.org .kid{position:relative;text-align:center;border:1px solid var(--gold-soft);border-radius:8px;padding:12px 8px;font-size:.92rem;font-weight:600;background:var(--surface-2)}
+.org .kid::before{content:"";position:absolute;top:-21px;left:50%;width:2px;height:20px;background:var(--gold)}
+.org .kid.me{background:var(--red);border-color:var(--red)}
+.org p{margin-top:14px;font-size:.88rem;color:var(--mute);text-align:center}
+
+/* ---------- Trụ sở ---------- */
+.hq{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start}
+.hq img{border-radius:12px;border:1px solid var(--line);cursor:zoom-in}
+.hq p{color:#e2dbc7;margin-bottom:12px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.facts div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:.88rem;color:#d9d2bd}
+.facts b{display:block;font-family:var(--display);font-size:1.45rem;color:var(--gold);font-variant-numeric:tabular-nums}
+
+/* ---------- Thư viện ảnh ---------- */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.gal button{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-align:left;padding:0;display:flex;flex-direction:column}
+.gal img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.gal span{padding:10px 12px;font-size:.84rem;color:#d9d2bd;line-height:1.45}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(5,10,7,.94);display:none;place-items:center;padding:16px}
+.lb.open{display:grid}
+.lb figure{max-width:min(1100px,100%);display:grid;gap:10px}
+.lb img{max-height:76vh;margin:0 auto;border-radius:8px}
+.lb figcaption{text-align:center;color:var(--text);font-size:.95rem}
+.lb .x,.lb .pv,.lb .nx{position:absolute;border:1px solid var(--line);background:var(--surface);width:44px;height:44px;border-radius:50%;font-size:1.2rem}
+.lb .x{top:14px;right:14px}.lb .pv{left:10px;top:50%}.lb .nx{right:10px;top:50%}
+
+/* ---------- Trắc nghiệm ---------- */
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;max-width:760px}
+.quiz .prog{font-size:.85rem;color:var(--mute);font-variant-numeric:tabular-nums;margin-bottom:8px}
+.quiz h3{font-size:1.25rem;margin-bottom:16px}
+.quiz .opts{display:grid;gap:10px}
+.quiz .opts button{text-align:left;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.quiz .opts button:hover:not(:disabled){border-color:var(--gold)}
+.quiz .opts button.ok{background:#1f5a3a;border-color:#58c08a}
+.quiz .opts button.no{background:#5a1f1a;border-color:var(--red)}
+.quiz .why{margin-top:14px;font-size:.93rem;color:#e2dbc7;min-height:1.6em}
+.quiz .next{margin-top:14px}
+
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.mem{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:14px 16px}
+.mem small{display:block;color:var(--gold);font-weight:600;letter-spacing:.04em}
+.mem b{display:block;font-family:var(--display);font-size:1.12rem;margin:2px 0}
+.mem span{font-size:.88rem;color:var(--mute)}
+footer{margin-top:72px;border-top:3px solid var(--gold);background:#0a120e;padding:36px 0 48px;font-size:.9rem;color:var(--mute)}
+footer h2{font-size:1.2rem;color:var(--text);margin-bottom:10px}
+footer ol{padding-left:20px;display:grid;gap:6px;margin-bottom:18px}
+footer .note{border-left:3px solid var(--red);padding-left:12px;max-width:75ch}
+
+@media (max-width:820px){
+  .panel,.hq,.q.lead{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr;gap:6px}
+  .fl,.fl:first-child{clip-path:none;padding:12px 14px;border-radius:8px}
+  .org .kids{grid-template-columns:1fr 1fr}
+  .hero{background:linear-gradient(180deg,rgba(13,23,18,.9),rgba(13,23,18,.96)),url("img/le75-hchcm.jpg") center/cover no-repeat}
+  section{padding-top:48px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="mo-dau">
+  <div class="wrap">
+    <div class="eyebrow">Không gian biên niên lịch sử · Lực lượng Văn phòng Cơ quan Cảnh sát điều tra</div>
+    <div class="big"><div class="n">75</div><div class="yr">NĂM<br>1951 · 2026</div></div>
+    <h1>Xây dựng, chiến đấu, trưởng thành và phát triển</h1>
+    <div class="dates">31/12/1951 – 31/12/2026</div>
+    <p class="lead">Từ Phòng Chấp pháp của Nha Công an Trung ương năm 1951 đến đơn vị Anh hùng Lực lượng vũ trang nhân dân hôm nay, bảy mươi lăm năm ấy được kể lại qua từng dấu mốc, chiến công, lời căn dặn và hình ảnh tư liệu.</p>
+    <div class="honors"><span>Huân chương Hồ Chí Minh (2026)</span><span>Anh hùng Lực lượng vũ trang nhân dân (2026)</span><span>Huân chương Chiến công hạng Nhất (2016)</span></div>
+    <div class="cta"><a class="btn" href="#bien-nien">Bắt đầu tham quan</a><a class="btn ghost" href="#trac-nghiem">Thử tài hiểu biết</a></div>
+  </div>
+</header>
+
+<nav class="top" aria-label="Các khu trưng bày"><div class="wrap">
+  <a href="#bien-nien">Biên niên</a><a href="#thoi-ky">Bốn thời kỳ</a><a href="#chi-dao">Lời chỉ đạo</a><a href="#phan-thuong">Phần thưởng</a><a href="#to-chuc">Tổ chức</a><a href="#tru-so">Trụ sở mới</a><a href="#hinh-anh">Hình ảnh</a><a href="#trac-nghiem">Trắc nghiệm</a><a href="#nhom-du-thi">Nhóm dự thi</a><a href="#nguon">Nguồn</a>
+</div></nav>
+
+<main>
+<section aria-label="Những con số"><div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>75 năm</b><span>kể từ ngày thành lập Phòng Chấp pháp, 31/12/1951</span></div>
+    <div class="stat"><b>04 đơn vị</b><span>điều tra chuyên sâu hình thành theo Pháp lệnh năm 2004</span></div>
+    <div class="stat"><b>5 năm</b><span>năm 2025 có khối lượng điều tra, xử lý tội phạm lớn nhất trong 5 năm</span></div>
+    <div class="stat"><b>242 ngày</b><span>trụ sở Cơ quan CSĐT Bộ Công an hoàn thành vượt tiến độ</span></div>
+  </div>
+</div></section>
+
+<section id="bien-nien"><div class="wrap">
+  <div class="sh"><div class="eyebrow">Khu 1</div><h2>Dòng biên niên 1945 – 2026</h2>
+    <p>Chọn một thời kỳ để lọc các dấu mốc. Mốc viền vàng là sự kiện bước ngoặt.</p>
+    <button class="listen" data-read="bien-nien" aria-pressed="false">Nghe thuyết minh</button></div>
+  <div class="chips" id="chips" role="group" aria-label="Lọc theo thời kỳ"></div>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<section id="thoi-ky"><div class="wrap">
+  <div class="sh"><div class="eyebrow">Khu 2</div><h2>Chiến công qua bốn thời kỳ</h2>
+    <p>Mỗi giai đoạn cách mạng đặt ra một nhiệm vụ riêng, và lực lượng đều để lại những chuyên án, vụ án tiêu biểu.</p></div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="panel" id="panel" role="tabpanel"></div>
+</div></section>
+
+<section id="chi-dao"><div class="wrap">
+  <div class="sh"><div class="eyebrow">Khu 3</div><h2>Lời phát biểu, chỉ đạo và ghi nhận</h2>
+    <p>Trích từ tường thuật Lễ kỷ niệm 75 năm Ngày truyền thống (20/12/2026) và các hội nghị, sự kiện của đơn vị trên Cổng Thông tin điện tử Bộ Công an.</p>
+    <button class="listen" data-read="chi-dao" aria-pressed="false">Nghe thuyết minh</button></div>
+  <div class="quotes" id="quotes"></div>
+  <h3 style="margin:34px 0 4px;font-size:1.35rem">Sáu nhiệm vụ trọng tâm Tổng Bí thư, Chủ tịch nước giao</h3>
+  <p style="color:var(--mute);max-width:70ch">Lược ghi theo bài tường thuật Lễ kỷ niệm ngày 20/12/2026.</p>
+  <div class="tasks">
+    <div class="task"><b>Mẫu mực về thượng tôn pháp luật</b>Xây dựng lực lượng điển hình nhất trong Công an nhân dân về kỷ cương, nêu gương, liêm chính, chủ động bảo vệ công lý.</div>
+    <div class="task"><b>Nâng chất lượng điều tra</b>Nhận diện, dự báo tội phạm từ sớm, từ xa, từ cơ sở; điều tra đúng người, đúng tội, đúng pháp luật, không để oan, sai, không bỏ lọt tội phạm.</div>
+    <div class="task"><b>Nòng cốt xây dựng xã hội không tội phạm</b>Phát huy vai trò trung tâm tham mưu, điều phối toàn diện công tác điều tra của lực lượng Cảnh sát nhân dân.</div>
+    <div class="task"><b>Điều tra gắn với kiến tạo phát triển</b>Làm rõ nguyên nhân, điều kiện phát sinh tội phạm, kiến nghị khắc phục sơ hở, khơi thông nguồn lực phát triển kinh tế – xã hội.</div>
+    <div class="task"><b>Dẫn dắt hợp tác quốc tế</b>Tăng đóng góp của Việt Nam trước thách thức từ tội phạm xuyên quốc gia, tội phạm công nghệ cao.</div>
+    <div class="task"><b>Cách mạng, chính quy, tinh nhuệ, hiện đại</b>Đẩy mạnh chuyển đổi số tố tụng hình sự; làm chủ công nghệ, dữ liệu lớn để truy vết dòng tiền, tài sản số.</div>
+  </div>
+</div></section>
+
+<section id="phan-thuong"><div class="wrap">
+  <div class="sh"><div class="eyebrow">Khu 4</div><h2>Phần thưởng cao quý</h2>
+    <p>Những ghi nhận của Đảng, Nhà nước, Chính phủ và Bộ Công an được nêu trong các tư liệu chính thống đã dẫn.</p></div>
+  <div class="awards" id="awards"></div>
+</div></section>
+
+<section id="to-chuc"><div class="wrap">
+  <div class="sh"><div class="eyebrow">Khu 5</div><h2>Tổ chức điều tra qua các mốc</h2>
+    <p>Tên gọi và mô hình nhiều lần được kiện toàn, sứ mệnh điều tra, xử lý tội phạm thì xuyên suốt.</p></div>
+  <div class="flow">
+    <div class="fl"><b>1951</b><span>Phòng Chấp pháp (Ty Bảo vệ chính trị) và Ban Chấp pháp ở Công an Liên khu</span></div>
+    <div class="fl"><b>1981</b><span>Cục Cảnh sát điều tra xét hỏi thuộc Tổng cục Cảnh sát nhân dân</span></div>
+    <div class="fl"><b>1992</b><span>Cục Cảnh sát điều tra; Phòng ở cấp tỉnh, Đội ở cấp huyện</span></div>
+    <div class="fl now"><b>2004 đến nay</b><span>Văn phòng Cơ quan Cảnh sát điều tra</span></div>
+  </div>
+  <div class="org">
+    <div class="root">Cơ quan Cảnh sát điều tra (theo Pháp lệnh ngày 20/8/2004)</div>
+    <div class="stem"></div>
+    <div class="kids">
+      <div class="kid me">Văn phòng Cơ quan Cảnh sát điều tra</div>
+      <div class="kid">Cục CSĐT tội phạm về trật tự xã hội</div>
+      <div class="kid">Cục CSĐT tội phạm về ma túy</div>
+      <div class="kid">Cục CSĐT tội phạm về trật tự quản lý kinh tế và chức vụ</div>
+    </div>
+    <p>Công an các địa phương cũng thành lập các đơn vị tương ứng phù hợp.</p>
+  </div>
+</div></section>
+
+<section id="tru-so"><div class="wrap">
+  <div class="sh"><div class="eyebrow">Khu 6</div><h2>Trụ sở mới, tâm thế mới</h2>
+    <p>Công trình gắn biển chào mừng 80 năm Ngày truyền thống Công an nhân dân.</p></div>
+  <div class="hq">
+    <figure><img src="img/truso-catbang.jpg" alt="Cắt băng khánh thành trụ sở" data-zoom="Các đồng chí lãnh đạo cắt băng khánh thành Trụ sở Cơ quan Cảnh sát điều tra Bộ Công an (09/8/2025)."><figcaption>Lễ khánh thành và gắn biển Trụ sở Cơ quan CSĐT Bộ Công an, xã Tam Hưng, Hà Nội, sáng 09/8/2025.</figcaption></figure>
+    <div>
+      <p>Dự án là một trong những công trình trọng điểm trong chiến lược hiện đại hóa trụ sở, cơ sở vật chất phục vụ điều tra, đấu tranh phòng chống tội phạm, cụ thể hóa Nghị quyết số 12 ngày 16/3/2022 của Bộ Chính trị.</p>
+      <p>Trụ sở phục vụ Văn phòng Cơ quan CSĐT và là trung tâm điều hành nghiệp vụ chung cho nhiều đơn vị chuyên môn, với tầm nhìn dài hạn đến năm 2050.</p>
+      <div class="facts">
+        <div><b>16/8/2024</b>Khởi công</div>
+        <div><b>02/2025</b>Cất nóc công trình</div>
+        <div><b>09/8/2025</b>Khánh thành, gắn biển</div>
+        <div><b>10,3 ha</b>Tổng diện tích dự án</div>
+        <div><b>100%</b>Khối lượng theo thiết kế sau gần 12 tháng</div>
+        <div><b>242 ngày</b>Vượt tiến độ thi công</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="hinh-anh"><div class="wrap">
+  <div class="sh"><div class="eyebrow">Khu 7</div><h2>Thư viện ảnh tư liệu</h2>
+    <p>Chạm vào ảnh để xem lớn. Ảnh: Cổng Thông tin điện tử Bộ Công an.</p></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section id="trac-nghiem"><div class="wrap">
+  <div class="sh"><div class="eyebrow">Khu 8</div><h2>Trắc nghiệm tìm hiểu truyền thống</h2>
+    <p>Tám câu hỏi nhanh, đáp án có ngay trong các khu trưng bày phía trên.</p></div>
+  <div class="quiz" id="quiz" aria-live="polite"></div>
+</div></section>
+<section id="nhom-du-thi"><div class="wrap">
+  <div class="sh"><div class="eyebrow">Tác giả</div><h2>Nhóm dự thi</h2>
+    <p>Tám thành viên thực hiện mô hình và không gian trưng bày số này.</p></div>
+  <div class="team">
+    <div class="mem"><small>ThS, Thượng tá</small><b>Chu Hoàng Vũ</b><span>Khoa NVĐTHS</span></div>
+    <div class="mem"><small>TS, Thượng tá</small><b>Phạm Đức Lương</b><span>Khoa LLCT&amp;KHXHNV</span></div>
+    <div class="mem"><small>TS, Thượng tá</small><b>Nguyễn Thị Thu Hoà</b><span>Khoa LLCT&amp;KHXHNV</span></div>
+    <div class="mem"><small>ThS, Đại uý</small><b>Trần Nguyễn Sĩ Nguyên</b><span>Khoa LLCT&amp;KHXHNV</span></div>
+    <div class="mem"><small>ThS, Đại uý</small><b>Nguyễn Thành Thuận</b><span>Khoa LLCT&amp;KHXHNV</span></div>
+    <div class="mem"><small>TS, Thiếu tá</small><b>Nguyễn Thanh Nam</b><span>Khoa QLHC về TTXH</span></div>
+    <div class="mem"><small>CN, Đại uý</small><b>Nguyễn Thị Thuỳ Linh</b><span>Khoa QLHC về TTXH</span></div>
+    <div class="mem"><small>CN, Trung uý</small><b>Nguyễn Đức Bình</b><span>Khoa QLHC về TTXH</span></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="nguon"><div class="wrap">
+  <h2>Nguồn tư liệu</h2>
+  <ol>
+    <li><a href="https://bocongan.gov.vn/truyen-thong/longform/lich-su-truyen-thong-xay-dung-chien-dau-truong-thanh-cua-luc-luong-van-phong-co-quan-canh-sat-dieu-tra-1753376381">Lịch sử, truyền thống xây dựng, chiến đấu, trưởng thành của lực lượng Văn phòng Cơ quan Cảnh sát điều tra</a> (longform).</li>
+    <li><a href="https://bocongan.gov.vn/bai-viet/chu-dong-nhan-dien-du-bao-chinh-xac-tinh-hinh-toi-pham-tu-som-tu-xa-tu-co-so-1797747592">75 năm vẻ vang của lực lượng Văn phòng Cơ quan Cảnh sát điều tra: Chủ động nhận diện tội phạm từ sớm, từ xa</a> (20/12/2026).</li>
+    <li><a href="https://bocongan.gov.vn/bai-viet/van-phong-co-quan-canh-sat-dieu-tra-bo-cong-an-quyet-tam-giu-vung-danh-hieu-la-co-dau-trong-phong-trao-thi-dua-1766395581">Văn phòng Cơ quan CSĐT Bộ Công an quyết tâm giữ vững danh hiệu Lá cờ đầu trong phong trào thi đua</a> (22/12/2025).</li>
+    <li><a href="https://bocongan.gov.vn/truyen-thong/bai-viet/khanh-thanh-va-gan-bien-cong-trinh-tru-so-co-quan-canh-sat-dieu-tra-bo-cong-an-chao-mung-ky-niem-80-nam-ngay-truyen-thong-cand-1754717039">Khánh thành và gắn biển công trình Trụ sở Cơ quan Cảnh sát điều tra Bộ Công an</a> (09/8/2025).</li>
+    <li><a href="https://bocongan.gov.vn/bai-viet/van-phong-co-quan-canh-sat-dieu-tra-bo-cong-an-trien-khai-cong-tac-nam-2025-d2-t43047">Văn phòng Cơ quan CSĐT Bộ Công an triển khai công tác năm 2025</a> (04/01/2025).</li>
+    <li><a href="https://bocongan.gov.vn/tin-tuc-su-kien/van-phong-co-quan-canh-sat-dieu-tra-ky-niem-65-nam-ngay-truyen-thong-va-don-nhan-huan-chuong-chien-cong-hang-nhat-d17-t19381.html">Văn phòng Cơ quan CSĐT kỷ niệm 65 năm Ngày truyền thống và đón nhận Huân chương Chiến công hạng Nhất</a> (2016).</li>
+  </ol>
+  <p class="note">Sản phẩm dự thi cuộc thi tìm hiểu “Sáng tạo không gian biên niên lịch sử xây dựng, chiến đấu, trưởng thành và phát triển của lực lượng Văn phòng Cơ quan Cảnh sát điều tra (31/12/1951 – 31/12/2026)”. Đây không phải trang thông tin chính thức của Bộ Công an; nội dung và hình ảnh được biên tập từ các bài viết trên Cổng Thông tin điện tử Bộ Công an liệt kê ở trên.</p>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh lớn">
+  <button class="x" aria-label="Đóng">✕</button><button class="pv" aria-label="Ảnh trước">‹</button><button class="nx" aria-label="Ảnh sau">›</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+
+<script>
+const ERAS=[["all","Tất cả"],["phap","Kháng chiến chống Pháp"],["my","Kháng chiến chống Mỹ"],["sau75","Sau năm 1975"],["doimoi","Đổi mới"],["nay","2021 đến nay"]];
+const EVENTS=[
+ {e:"phap",d:"19/8/1945",t:"Lực lượng tiền thân ra đời",p:"Tổng khởi nghĩa giành thắng lợi ở Hà Nội rồi lan rộng cả nước. Các tổ chức đầu tiên của Công an nhân dân được thành lập ở ba miền: Sở Liêm phóng ở Bắc Bộ, Sở Trinh sát ở Trung Bộ và Quốc gia tự vệ cuộc ở Nam Bộ. Lực lượng tiền thân của Cơ quan điều tra trong Công an nhân dân hình thành từ đây."},
+ {e:"phap",k:1,d:"31/12/1951",t:"Thành lập Phòng Chấp pháp",p:"Trước yêu cầu cấp bách của cuộc kháng chiến chống thực dân Pháp và nhiệm vụ bảo vệ chính quyền cách mạng non trẻ, Phòng Chấp pháp thuộc Ty Bảo vệ chính trị, Nha Công an Trung ương được thành lập; ở Công an các Liên khu lập Ban Chấp pháp, với nhiệm vụ “bắt, hỏi cung các đối tượng thuộc các vụ án do thám phản động”. Đây là mốc son đánh dấu sự hình thành lực lượng chuyên trách điều tra tố tụng hình sự, tổ chức tiền thân đầu tiên của lực lượng Văn phòng Cơ quan CSĐT."},
+ {e:"phap",d:"1951 – 1954",t:"Góp phần làm nên chiến thắng Điện Biên Phủ",p:"Lực lượng Chấp pháp còn mỏng, trang bị thiếu thốn nhưng đã điều tra làm rõ nhiều vụ án gián điệp, phản động có tổ chức, hoàn thiện thủ tục tố tụng để xét xử công khai, giữ vững trật tự trị an khu căn cứ cách mạng và vùng tự do."},
+ {e:"my",d:"1954 – 1975",t:"Bảo vệ hậu phương lớn miền Bắc",p:"Lực lượng Chấp pháp phối hợp các lực lượng nghiệp vụ khám phá hàng trăm vụ án gián điệp, gián điệp biệt kích, tổ chức phản động, góp phần làm thất bại kế hoạch “Bắc tiến” của Mỹ ngụy; trực tiếp thụ lý hàng ngàn vụ án, chuyên án, trong đó có nhiều vụ án kinh tế, hình sự lớn."},
+ {e:"sau75",d:"Sau năm 1975",t:"Giữ vững an ninh vùng mới giải phóng",p:"Tình hình an ninh chính trị, trật tự xã hội ở vùng mới giải phóng hết sức phức tạp. Dưới sự lãnh đạo của Đảng ủy Bộ Nội vụ, lực lượng Chấp pháp chủ động xây dựng phương án, điều tra xử lý kịp thời hoạt động gián điệp, chiến tranh tâm lý, kích động gây rối, bạo loạn."},
+ {e:"sau75",d:"8/1978 – 3/1979",t:"Chiến tranh biên giới Tây Nam và phía Bắc",p:"Các thế lực thù địch trong và ngoài nước tiếp tục chống phá, tội phạm hình sự gia tăng hoạt động. Nhiệm vụ bảo vệ an ninh chính trị, trật tự an toàn xã hội đặt ra yêu cầu rất nặng nề cho toàn lực lượng."},
+ {e:"sau75",k:1,d:"12/6/1981",t:"Nghị định số 250/CP",p:"Hội đồng Chính phủ quy định nhiệm vụ, quyền hạn và tổ chức của Bộ Nội vụ (nay là Bộ Công an). Cục Chấp pháp được bố trí thành Cục An ninh điều tra xét hỏi thuộc Tổng cục An ninh nhân dân và Cục Cảnh sát điều tra xét hỏi thuộc Tổng cục Cảnh sát nhân dân. Công an cấp tỉnh có Phòng, cấp huyện có Đội Cảnh sát điều tra xét hỏi. Lực lượng điều tra xét hỏi trở thành lực lượng điều tra chuyên trách theo tố tụng hình sự."},
+ {e:"doimoi",d:"1986",t:"Đất nước bước vào thời kỳ đổi mới",p:"Tội phạm hoạt động theo băng, ổ nhóm, dùng vũ khí nóng; tư thương lợi dụng sơ hở của cơ chế quản lý kinh tế để làm hàng giả, buôn lậu. Yêu cầu đặt ra là phải có hành lang pháp lý đầy đủ cho hoạt động điều tra."},
+ {e:"doimoi",d:"28/6/1988",t:"Bộ luật Tố tụng hình sự đầu tiên",p:"Được thông qua tại kỳ họp thứ 3, Quốc hội khóa VIII."},
+ {e:"doimoi",d:"04/4/1989",t:"Pháp lệnh Tổ chức điều tra hình sự",p:"Ủy ban Thường vụ Quốc hội ban hành Pháp lệnh, tạo cơ sở pháp lý cho tổ chức và hoạt động của Cơ quan điều tra."},
+ {e:"doimoi",k:1,d:"27/3/1992",t:"Cục Cảnh sát điều tra",p:"Bộ trưởng Bộ Nội vụ ký các quyết định quy định nhiệm vụ, quyền hạn và tổ chức của Cục Cảnh sát điều tra. Ở Công an cấp tỉnh có Phòng Cảnh sát điều tra, ở Công an cấp huyện có Đội Cảnh sát điều tra."},
+ {e:"doimoi",k:1,d:"20/8/2004",t:"Văn phòng Cơ quan Cảnh sát điều tra",p:"Ủy ban Thường vụ Quốc hội ban hành Pháp lệnh Tổ chức điều tra hình sự mới thay thế Pháp lệnh năm 1989. Cơ quan Cảnh sát điều tra được tách thành 04 đơn vị điều tra theo hướng chuyên sâu: Văn phòng Cơ quan CSĐT; Cục CSĐT tội phạm về trật tự xã hội; Cục CSĐT tội phạm về ma túy; Cục CSĐT tội phạm về trật tự quản lý kinh tế và chức vụ."},
+ {e:"doimoi",d:"2016",t:"65 năm Ngày truyền thống",p:"Văn phòng Cơ quan Cảnh sát điều tra kỷ niệm 65 năm Ngày truyền thống và đón nhận Huân chương Chiến công hạng Nhất."},
+ {e:"nay",d:"2021",t:"Cờ thi đua của Chính phủ",p:"Bộ trưởng Bộ Công an trao Cờ thi đua của Chính phủ cho Văn phòng Cơ quan CSĐT Bộ Công an.",img:"co-thi-dua-2021",c:"Lễ trao Cờ thi đua của Chính phủ cho Văn phòng Cơ quan CSĐT Bộ Công an (năm 2021)."},
+ {e:"nay",d:"16/8/2024",t:"Khởi công trụ sở Cơ quan CSĐT Bộ Công an",p:"Dự án có tổng diện tích 10,3 ha gồm tòa nhà văn phòng, trung tâm kiểm định môi trường, khu doanh trại, nhà ăn, khu trực ban tiếp dân cùng hệ thống hạ tầng kỹ thuật."},
+ {e:"nay",d:"04/01/2025",t:"Cờ thi đua xuất sắc của Chính phủ năm 2024",p:"Tại Hội nghị tổng kết công tác năm 2024, Văn phòng Cơ quan CSĐT Bộ Công an được tặng Cờ thi đua xuất sắc của Chính phủ. Thứ trưởng Nguyễn Văn Long yêu cầu tiếp tục phát huy vai trò “Tư lệnh” hệ lực lượng Văn phòng Cơ quan CSĐT.",img:"tk2024-khen",c:"Hội nghị tổng kết công tác năm 2024, triển khai chương trình công tác năm 2025."},
+ {e:"nay",d:"02/2025",t:"Cất nóc công trình trụ sở",p:"Văn phòng Cơ quan CSĐT Bộ Công an tổ chức Lễ cất nóc công trình trụ sở Cơ quan CSĐT Bộ Công an tại Hà Nội.",img:"cat-noc-2025",c:"Lễ cất nóc công trình trụ sở Cơ quan CSĐT Bộ Công an (tháng 02/2025)."},
+ {e:"nay",d:"5/2025",t:"Hội nghị song phương Việt Nam – Hàn Quốc",p:"Lãnh đạo Văn phòng Cơ quan CSĐT Bộ Công an, Văn phòng Interpol Việt Nam cùng đại biểu dự hội nghị, thúc đẩy hợp tác quốc tế đấu tranh phòng, chống tội phạm.",img:"interpol-2025",c:"Đại biểu dự Hội nghị song phương Việt Nam – Hàn Quốc (tháng 5/2025)."},
+ {e:"nay",k:1,d:"09/8/2025",t:"Khánh thành, gắn biển trụ sở mới",p:"Sau gần 12 tháng thi công, dự án hoàn thành 100% khối lượng theo thiết kế, vượt tiến độ 242 ngày, được Bộ Công an chọn gắn biển công trình chào mừng 80 năm Ngày truyền thống Công an nhân dân.",img:"truso-ganbien",c:"Các đồng chí lãnh đạo gắn biển công trình chào mừng kỷ niệm 80 năm Ngày truyền thống Công an nhân dân."},
+ {e:"nay",d:"22/12/2025",t:"Lá cờ đầu phong trào thi đua",p:"Năm 2025, công tác điều tra, xử lý tội phạm đạt khối lượng lớn nhất trong 5 năm; số đối tượng giam giữ phải quản lý tăng 64,2% so với năm 2024. Đơn vị được tặng Cờ thi đua xuất sắc của Chính phủ; Phòng 3 được tặng Huân chương Chiến công hạng Nhất.",img:"tk2025-hccc",c:"Thứ trưởng Nguyễn Văn Long trao Huân chương Chiến công hạng Nhất tặng Phòng 3, Văn phòng Cơ quan CSĐT Bộ Công an."},
+ {e:"nay",k:1,d:"20/12/2026",t:"Lễ kỷ niệm 75 năm, đón nhận Huân chương Hồ Chí Minh và danh hiệu Anh hùng",p:"Bộ Công an tổ chức Lễ kỷ niệm 75 năm Ngày truyền thống lực lượng Văn phòng Cơ quan CSĐT. Tổng Bí thư, Chủ tịch nước Tô Lâm dự, trao Huân chương Hồ Chí Minh và bức tượng Bác Hồ về thăm quê tặng lực lượng; trao danh hiệu Anh hùng Lực lượng vũ trang nhân dân tặng Văn phòng Cơ quan CSĐT Bộ Công an.",img:"le75-hchcm",c:"Tổng Bí thư, Chủ tịch nước Tô Lâm trao Huân chương Hồ Chí Minh tặng lực lượng Văn phòng Cơ quan CSĐT."}
+];
+const PERIODS=[
+ {n:"Kháng chiến chống Pháp",h:"Phá tề, trừ gian, bảo vệ căn cứ cách mạng",p:["Ngay từ khi thành lập, lực lượng Chấp pháp đã tham mưu cho lãnh đạo Nha Công an Trung ương về công tác điều tra xét hỏi, phân biệt rõ thực, hư, nặng, nhẹ để xét xử đúng chính sách của Đảng và Chính phủ.","Nhiều vụ án gián điệp, phản động có tổ chức được làm rõ và đưa ra xét xử công khai, kịp thời giáo dục, răn đe, đập tan âm mưu chống phá của bọn Việt gian phản động, góp phần vào chiến thắng lịch sử Điện Biên Phủ."],c:["Vụ “Liên tôn, liên minh” ở Thanh Hóa","Vụ E Ly (Pháp) hoạt động gián điệp ở Ninh Thuận","Vụ “Tân Phong cách mạng hội” ở Hà Nội, Hà Đông, Hưng Yên, Hải Phòng"]},
+ {n:"Kháng chiến chống Mỹ cứu nước",h:"Làm thất bại kế hoạch “Bắc tiến”",p:["Lực lượng Chấp pháp chủ động, liên tục đấu tranh khám phá hàng trăm vụ án gián điệp, gián điệp biệt kích, tổ chức phản động; phát động quần chúng tham gia bảo mật phòng gian trên mọi lĩnh vực.","Trực tiếp thụ lý điều tra hàng ngàn vụ án, chuyên án, phục vụ hai nhiệm vụ chiến lược: xây dựng chủ nghĩa xã hội ở miền Bắc và đấu tranh giải phóng miền Nam, thống nhất đất nước."],c:["Vụ bạo loạn ở Đồng Văn (Hà Giang) và Pha Long (Lào Cai)","Vụ hoạt động phỉ ở vùng Đông Bắc, từ Bắc Giang đến Hải Dương","Vụ án tham ô tài sản xã hội chủ nghĩa ở Tổng cục Lương thực","Vụ án giết người do Chủ nhiệm Văn phòng Nông nghiệp thực hiện"]},
+ {n:"Sau năm 1975",h:"Trưởng thành thành lực lượng điều tra chuyên trách",p:["Những ngày đầu thống nhất, lực lượng Chấp pháp phối hợp chặt chẽ với các lực lượng trong và ngoài ngành, xử lý kịp thời hoạt động gián điệp, chiến tranh tâm lý, kích động gây rối, các vụ xâm phạm tính mạng nhân dân và tài sản Nhà nước.","Từ Nghị định 250/CP năm 1981, lực lượng Cảnh sát điều tra xét hỏi điều tra, khám phá nhiều chuyên án kinh tế lớn."],c:["Vụ cố ý làm trái nguyên tắc quản lý kinh tế ở Xưởng dụng cụ cao su, Tổng cục Đường sắt","Vụ cố ý làm trái, tham ô, đưa hối lộ ở Tổng công ty Xuất nhập khẩu khoáng sản, Bộ Ngoại thương","Vụ buôn lậu của tàu Ba Đình, Công ty Vận tải biển Hà Nội: đề nghị truy tố 30 bị can, trong đó có 12 thủy thủ"]},
+ {n:"Từ năm 1986 đến nay",h:"Không có vùng cấm, không có ngoại lệ",p:["Lực lượng Cảnh sát điều tra xử lý kịp thời nhiều vụ án hình sự, kinh tế, tham nhũng, buôn lậu lớn, được Đảng, Nhà nước và nhân dân đánh giá cao.","Những năm gần đây, Văn phòng Cơ quan CSĐT trực tiếp thụ lý nhiều vụ án đặc biệt nghiêm trọng, phức tạp, chưa có tiền lệ, tháo gỡ nhiều “điểm nghẽn” nghiệp vụ; từ thực tiễn điều tra đã kiến nghị khắc phục sơ hở trong quản lý nhà nước."],c:["Chuyên án triệt phá băng nhóm Khánh “trắng” ở Hà Nội và Năm Cam ở TP Hồ Chí Minh","Vụ án tại Công ty Tiếp thị đầu tư nông nghiệp; vụ Tân Trường Sanh; vụ PMU18; vụ Vinashin","Vụ án tại Tập đoàn Dầu khí (PVN), PVC và PVTEX","Vụ gian lận thi THPT quốc gia 2018 tại Hà Giang, Hòa Bình, Sơn La","Các vụ án về quản lý đất đai, tài sản nhà nước tại Đà Nẵng, TP Hồ Chí Minh (8-12 Lê Duẩn; 2-4-6 Hai Bà Trưng; Sabeco), Bình Thuận","Vụ thao túng thị trường chứng khoán tại Tập đoàn FLC; vụ án tại Tân Hiệp Phát","Năm 2025: vụ kẹo rau củ Kera; vụ sản xuất, buôn bán thực phẩm giả"]}
+];
+const QUOTES=[
+ {lead:1,img:"le75-tbt",q:"Cần tiếp tục đổi mới mạnh mẽ tư duy, phương pháp công tác; khẳng định vững chắc vị thế là ‘trái tim’, là ‘đầu não’, ‘hệ thần kinh trung ương’ tham mưu, điều phối toàn diện công tác điều tra của lực lượng Cảnh sát nhân dân.",w:"Tổng Bí thư, Chủ tịch nước Tô Lâm",s:"Phát biểu tại Lễ kỷ niệm 75 năm Ngày truyền thống, 20/12/2026"},
+ {q:"Hơn ai hết, toàn lực lượng phải không ngừng rèn luyện, nâng cao bản lĩnh chính trị, phẩm chất đạo đức, ý thức tổ chức kỷ luật, luôn đặt mình trong khuôn khổ của tổ chức… bảo vệ và bảo đảm cao nhất lợi ích quốc gia, dân tộc, quyền và lợi ích hợp pháp của tổ chức, cá nhân, tuyệt đối không để xảy ra sai sót.",w:"Tổng Bí thư, Chủ tịch nước Tô Lâm",s:"Lễ kỷ niệm 75 năm, 20/12/2026"},
+ {q:"Không có vùng cấm, không có ngoại lệ, bất kể người đó là ai.",w:"Phương châm điều tra, xử lý các vụ án lớn",s:"Được Tổng Bí thư, Chủ tịch nước ghi nhận tại Lễ kỷ niệm 75 năm"},
+ {q:"Các vụ việc, vụ án đều xảy ra ở cơ sở, vì vậy phải củng cố đội ngũ Công an cấp xã bảo đảm tinh thông nghiệp vụ, giải quyết kịp thời các vụ án, vụ việc ngay từ ban đầu.",w:"Thượng tướng Nguyễn Văn Long, Thứ trưởng, Thủ trưởng Cơ quan CSĐT Bộ Công an",s:"Hội nghị tổng kết công tác năm 2025, 22/12/2025"},
+ {q:"Bắt, hỏi cung các đối tượng thuộc các vụ án do thám phản động.",w:"Nhiệm vụ đầu tiên của Phòng Chấp pháp và Ban Chấp pháp",s:"Nghị quyết ngày 31/12/1951, dẫn theo diễn văn của Trung tướng Trần Minh Tiến, Chánh Văn phòng Cơ quan CSĐT Bộ Công an"},
+ {q:"Theo lời Bác dạy – Đổi mới tư duy, nâng cao tri thức – Chính quy, hiện đại – Vì Đảng, vì dân.",w:"Khẩu hiệu hành động của lực lượng Công an nhân dân năm 2026",s:"Được quán triệt tại Hội nghị tổng kết của đơn vị, 22/12/2025"}
+];
+const STAR='<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="#e6bd57" stroke-width="4"/><polygon fill="#e6bd57" points="50,16 58,40 84,40 63,56 71,81 50,66 29,81 37,56 16,40 42,40"/></svg>';
+const AWARDS=[
+ {top:1,y:"2026",t:"Huân chương Hồ Chí Minh",p:"Tặng lực lượng Văn phòng Cơ quan CSĐT vì đã có công lao to lớn, đặc biệt xuất sắc. Trao tại Lễ kỷ niệm 75 năm, ngày 20/12/2026."},
+ {top:1,y:"2026",t:"Anh hùng Lực lượng vũ trang nhân dân",p:"Danh hiệu tặng Văn phòng Cơ quan CSĐT Bộ Công an vì đã có thành tích đặc biệt xuất sắc."},
+ {y:"2016",t:"Huân chương Chiến công hạng Nhất",p:"Đón nhận nhân dịp kỷ niệm 65 năm Ngày truyền thống."},
+ {y:"2021 · 2024 · 2025",t:"Cờ thi đua của Chính phủ",p:"Cờ thi đua xuất sắc của Chính phủ trong phong trào thi đua “Vì an ninh Tổ quốc” các năm 2024, 2025; Cờ thi đua của Chính phủ trao năm 2021."},
+ {y:"2025",t:"Huân chương Chiến công hạng Nhất tặng Phòng 3",p:"Trao tại Hội nghị tổng kết công tác năm 2025, cùng Huân chương Chiến công các hạng tặng nhiều cá nhân."},
+ {y:"2024",t:"Cờ thi đua của Bộ Công an tặng Phòng 1",p:"Trao tại Hội nghị tổng kết công tác năm 2024; nhiều tập thể đạt danh hiệu Đơn vị Quyết thắng."}
+];
+const GALLERY=[
+ ["le75-hchcm","Tổng Bí thư, Chủ tịch nước Tô Lâm trao Huân chương Hồ Chí Minh tặng lực lượng Văn phòng Cơ quan CSĐT (20/12/2026)."],
+ ["le75-anhhung","Trao danh hiệu Anh hùng Lực lượng vũ trang nhân dân tặng Văn phòng Cơ quan CSĐT Bộ Công an."],
+ ["le75-tbt","Tổng Bí thư, Chủ tịch nước phát biểu tại Lễ kỷ niệm."],
+ ["le75-daibieu","Tổng Bí thư, Chủ tịch nước Tô Lâm và các đại biểu dự buổi Lễ."],
+ ["le75-dienvan","Trung tướng Trần Minh Tiến, Chánh Văn phòng Cơ quan CSĐT Bộ Công an trình bày diễn văn."],
+ ["le75-thutruong","Thứ trưởng Nguyễn Văn Long phát biểu tại Lễ kỷ niệm."],
+ ["tk2025-toancanh","Toàn cảnh Hội nghị tổng kết công tác năm 2025 (22/12/2025)."],
+ ["tk2025-hccc","Trao Huân chương Chiến công hạng Nhất tặng Phòng 3 (22/12/2025)."],
+ ["truso-catbang","Cắt băng khánh thành Trụ sở Cơ quan CSĐT Bộ Công an (09/8/2025)."],
+ ["truso-ganbien","Gắn biển công trình chào mừng 80 năm Ngày truyền thống Công an nhân dân."],
+ ["truso-thamquan","Các đại biểu thăm quan Trụ sở Cơ quan CSĐT Bộ Công an."],
+ ["truso-trongcay","Các đồng chí lãnh đạo trồng cây lưu niệm trong khuôn viên trụ sở."],
+ ["cat-noc-2025","Lễ cất nóc công trình trụ sở Cơ quan CSĐT Bộ Công an (02/2025)."],
+ ["tk2024-co","Thứ trưởng Nguyễn Văn Long tặng Cờ thi đua của Bộ Công an cho tập thể Phòng 1 (04/01/2025)."],
+ ["tk2024-khen","Hội nghị tổng kết công tác năm 2024, triển khai chương trình công tác năm 2025."],
+ ["interpol-2025","Đại biểu dự Hội nghị song phương Việt Nam – Hàn Quốc (5/2025)."],
+ ["co-thi-dua-2021","Lễ trao Cờ thi đua của Chính phủ cho Văn phòng Cơ quan CSĐT Bộ Công an (2021)."]
+];
+const QUIZ=[
+ {q:"Ngày truyền thống của lực lượng Văn phòng Cơ quan Cảnh sát điều tra là ngày nào?",o:["19/8/1945","31/12/1951","12/6/1981","20/8/2004"],a:1,w:"Ngày 31/12/1951, Phòng Chấp pháp thuộc Ty Bảo vệ chính trị, Nha Công an Trung ương được thành lập."},
+ {q:"Tổ chức tiền thân đầu tiên của lực lượng có tên gọi là gì?",o:["Sở Liêm phóng","Phòng Chấp pháp","Cục Cảnh sát điều tra","Ty Trật tự"],a:1,w:"Phòng Chấp pháp ở Trung ương và Ban Chấp pháp ở Công an các Liên khu."},
+ {q:"Văn bản nào năm 1981 bố trí Cục Chấp pháp thành Cục An ninh điều tra xét hỏi và Cục Cảnh sát điều tra xét hỏi?",o:["Nghị định số 250/CP","Pháp lệnh Tổ chức điều tra hình sự","Bộ luật Tố tụng hình sự","Nghị quyết số 12"],a:0,w:"Nghị định số 250/CP ngày 12/6/1981 của Hội đồng Chính phủ."},
+ {q:"Bộ luật Tố tụng hình sự đầu tiên của Nhà nước ta được thông qua ngày nào?",o:["04/4/1989","27/3/1992","28/6/1988","20/8/2004"],a:2,w:"Ngày 28/6/1988, tại kỳ họp thứ 3 Quốc hội khóa VIII."},
+ {q:"Theo Pháp lệnh năm 2004, Cơ quan Cảnh sát điều tra được tách thành mấy đơn vị điều tra chuyên sâu?",o:["02 đơn vị","03 đơn vị","04 đơn vị","05 đơn vị"],a:2,w:"04 đơn vị, trong đó có Văn phòng Cơ quan Cảnh sát điều tra."},
+ {q:"Tại Lễ kỷ niệm 75 năm, lực lượng Văn phòng Cơ quan CSĐT đón nhận phần thưởng nào?",o:["Huân chương Sao vàng","Huân chương Hồ Chí Minh và danh hiệu Anh hùng LLVTND","Huân chương Quân công hạng Nhất","Huân chương Bảo vệ Tổ quốc"],a:1,w:"Huân chương Hồ Chí Minh và danh hiệu Anh hùng Lực lượng vũ trang nhân dân, trao ngày 20/12/2026."},
+ {q:"Trụ sở Cơ quan CSĐT Bộ Công an khánh thành ngày 09/8/2025 đã vượt tiến độ thi công bao nhiêu ngày?",o:["80 ngày","120 ngày","242 ngày","365 ngày"],a:2,w:"Công trình vượt tiến độ 242 ngày, tổng diện tích dự án 10,3 ha."},
+ {q:"Tổng Bí thư, Chủ tịch nước ví vị thế của Văn phòng Cơ quan CSĐT trong công tác điều tra của lực lượng Cảnh sát nhân dân là gì?",o:["“Lá chắn thép”","“Trái tim”, “đầu não”, “hệ thần kinh trung ương”","“Cánh tay nối dài”","“Thanh bảo kiếm”"],a:1,w:"Là “trái tim”, “đầu não”, “hệ thần kinh trung ương” tham mưu, điều phối toàn diện công tác điều tra."}
+];
+
+const $=s=>document.querySelector(s), el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+const eraName=Object.fromEntries(ERAS);
+
+/* Biên niên */
+const tl=$("#tl"),chips=$("#chips");
+EVENTS.forEach(v=>{const a=el("article","ev"+(v.k?" key":""));a.dataset.era=v.e;
+  a.innerHTML=`<div class="era">${eraName[v.e]}</div><div class="when">${v.d}</div><h3>${v.t}</h3><p>${v.p}</p>`+(v.img?`<figure><img loading="lazy" src="img/${v.img}.jpg" alt="${v.c}" data-zoom="${v.c}"><figcaption>${v.c}</figcaption></figure>`:"");
+  tl.append(a)});
+ERAS.forEach(([k,n],i)=>{const b=el("button","chip",n);b.type="button";b.setAttribute("aria-pressed",i===0);
+  b.onclick=()=>{chips.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+    tl.querySelectorAll(".ev").forEach(a=>a.hidden=k!=="all"&&a.dataset.era!==k)};chips.append(b)});
+
+/* Thời kỳ */
+const tabs=$("#tabs"),panel=$("#panel");
+function showP(i){tabs.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-selected",i===j));const P=PERIODS[i];
+  panel.innerHTML=`<div><h3>${P.h}</h3>${P.p.map(x=>`<p>${x}</p>`).join("")}</div><div class="cases"><h4>Chuyên án, vụ án điển hình</h4><ul>${P.c.map(x=>`<li>${x}</li>`).join("")}</ul></div>`}
+PERIODS.forEach((P,i)=>{const b=el("button","",P.n);b.type="button";b.setAttribute("role","tab");b.onclick=()=>showP(i);tabs.append(b)});showP(0);
+
+/* Trích dẫn, phần thưởng, ảnh */
+QUOTES.forEach(Q=>{const d=el("div","q"+(Q.lead?" lead":""));
+  d.innerHTML=`<div style="display:grid;gap:12px"><blockquote>${Q.q}</blockquote><cite><b>${Q.w}</b>${Q.s}</cite></div>`+(Q.img?`<img src="img/${Q.img}.jpg" alt="${Q.w}">`:"");$("#quotes").append(d)});
+AWARDS.forEach(A=>$("#awards").append(el("div","aw"+(A.top?" top":""),`${STAR}<div class="yr">${A.y}</div><h3>${A.t}</h3><p>${A.p}</p>`)));
+GALLERY.forEach(([f,c])=>{const b=el("button","",`<img loading="lazy" src="img/${f}.jpg" alt="${c}" data-zoom="${c}"><span>${c}</span>`);b.type="button";$("#gal").append(b)});
+
+/* Xem ảnh lớn */
+const lb=$("#lb");let zs=[],zi=0;
+function openZ(img){zs=[...document.querySelectorAll("img[data-zoom]")];zi=zs.indexOf(img);drawZ();lb.classList.add("open");lb.querySelector(".x").focus()}
+function drawZ(){const i=zs[zi];lb.querySelector("img").src=i.src;lb.querySelector("figcaption").textContent=i.dataset.zoom}
+document.addEventListener("click",e=>{const i=e.target.closest(".gal button")?.querySelector("img")||(e.target.matches("img[data-zoom]")?e.target:null);if(i)openZ(i)});
+lb.querySelector(".x").onclick=()=>lb.classList.remove("open");
+lb.querySelector(".pv").onclick=()=>{zi=(zi-1+zs.length)%zs.length;drawZ()};
+lb.querySelector(".nx").onclick=()=>{zi=(zi+1)%zs.length;drawZ()};
+lb.addEventListener("click",e=>{if(e.target===lb)lb.classList.remove("open")});
+document.addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")lb.classList.remove("open");if(e.key==="ArrowLeft")lb.querySelector(".pv").click();if(e.key==="ArrowRight")lb.querySelector(".nx").click()});
+
+/* Trắc nghiệm */
+const quiz=$("#quiz");let qi=0,score=0;
+function drawQ(){if(qi>=QUIZ.length){const m=score===QUIZ.length?"Xuất sắc! Bạn nắm vững truyền thống của lực lượng.":score>=5?"Khá tốt. Xem lại vài dấu mốc ở khu Biên niên nhé.":"Hãy tham quan lại các khu trưng bày rồi thử lần nữa.";
+    quiz.innerHTML=`<div class="prog">Kết quả</div><h3>Bạn trả lời đúng ${score}/${QUIZ.length} câu</h3><p class="why">${m}</p><button class="btn next" type="button">Làm lại</button>`;
+    quiz.querySelector("button").onclick=()=>{qi=0;score=0;drawQ()};return}
+  const Q=QUIZ[qi];quiz.innerHTML=`<div class="prog">Câu ${qi+1}/${QUIZ.length} · Đúng ${score}</div><h3>${Q.q}</h3><div class="opts">${Q.o.map((o,i)=>`<button type="button" data-i="${i}">${"ABCD"[i]}. ${o}</button>`).join("")}</div><p class="why"></p>`;
+  quiz.querySelectorAll(".opts button").forEach(b=>b.onclick=()=>{const i=+b.dataset.i;quiz.querySelectorAll(".opts button").forEach((x,j)=>{x.disabled=true;if(j===Q.a)x.classList.add("ok")});
+    if(i===Q.a)score++;else b.classList.add("no");quiz.querySelector(".why").textContent=(i===Q.a?"Chính xác. ":"Chưa đúng. ")+Q.w;
+    const n=el("button","btn next",qi+1<QUIZ.length?"Câu tiếp theo":"Xem kết quả");n.type="button";n.onclick=()=>{qi++;drawQ()};quiz.append(n);n.focus()})}
+drawQ();
+
+/* Thuyết minh bằng giọng đọc của trình duyệt */
+const synth=window.speechSynthesis;
+document.querySelectorAll(".listen").forEach(b=>{if(!synth){b.hidden=true;return}
+  b.onclick=()=>{try{const on=b.getAttribute("aria-pressed")==="true";synth.cancel();document.querySelectorAll(".listen").forEach(x=>{x.setAttribute("aria-pressed",false);x.textContent="Nghe thuyết minh"});if(on)return;
+    const txt=b.dataset.read==="bien-nien"?EVENTS.map(v=>`${v.d}. ${v.t}. ${v.p}`).join(" "):QUOTES.map(q=>`${q.w}: ${q.q}`).join(" ");
+    const u=new SpeechSynthesisUtterance(txt);u.lang="vi-VN";u.rate=1;const v=synth.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith("vi"));if(v)u.voice=v;
+    u.onend=u.onerror=()=>{b.setAttribute("aria-pressed",false);b.textContent="Nghe thuyết minh"};b.setAttribute("aria-pressed",true);b.textContent="Dừng thuyết minh";synth.speak(u)}catch(e){b.hidden=true}}});
+
+/* Đánh dấu mục đang xem trên thanh điều hướng */
+const links=[...document.querySelectorAll("nav.top a")];
+if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+  document.querySelectorAll("section[id],footer[id]").forEach(s=>io.observe(s))}
+</script>
+</body>
+</html>
